@@ -1,25 +1,25 @@
 {
-  "edition": "evening",
-  "timestamp": "2026-12-02T14:47:29.138999+05:30",
+  "edition": "morning",
+  "timestamp": "2026-12-03T03:21:53.057405+05:30",
   "en": {
     "breaking": [
-      "1. Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-      "2. Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-      "3. China tested a new space-based weapon, Pentagon says",
-      "4. North Korea and China pledged closer ties in Kim's first state visit",
-      "5. India wants a bigger parliament – but who wins, who loses?",
-      "6. Ugandan music legend Jose Chameleone dies aged 47",
-      "7. Chinese cuisine gains Unesco cultural heritage status",
-      "8. Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
-      "9. Mass trial of more than 560 alleged gang members begins in El Salvador",
-      "10. More than 220 migrants die after boat capsizes off Mauritania, official says"
+      "1. Rubio warns Ukraine war risks spreading into other countries",
+      "2. German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "3. South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+      "4. US considering new Arctic strategy that would push allies to ramp up security spending",
+      "5. Confusion as hundreds feared dead in boat incident off Mauritania",
+      "6. Chile judge frees French athletes held after posing at off-bounds geoglyph",
+      "7. Trump condemns decision to strip John Wayne's name from California airport",
+      "8. North Korea and China pledged closer ties in Kim's first state visit",
+      "9. Two children and police officer killed by man in New Jersey",
+      "10. Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96"
     ],
     "india": [
-      "1. Keralam CM announces mission for lifelong personalised care for persons with disabilities",
-      "2. Special Parliament session on delimitation LIVE: Arjun Ram Meghwal moves the delimitation package in Rajya Sabha",
-      "3. CM Vijay to move Supreme Court against order dismissing his plea to reject election petition, Madras HC told",
-      "4. Palaniswami expresses happiness over Lok Sabha passing delimitation Bill",
-      "5. Centre has neglected Karnataka, says CM"
+      "1. It’s good: expelled JD(U) MLA Anant Singh on Lok Sabha clearing delimitation Bills",
+      "2. Special Parliament session on delimitation: Heated debate in Rajya Sabha as it takes up delimitation Bills",
+      "3. Special Parliament session on delimitation highlights: Rajya Sabha adjourned after late-night debate; PM appeals for unanimity on Bills",
+      "4. Two more AAP MLAs quit, switch to BJP ahead of 2027 Punjab polls",
+      "5. CBI registers case against man allegedly posing as PMO functionary"
     ],
     "finance": [
       "1. Warren Buffett, the billionaire sage of investing, dies at age 96",
@@ -34,49 +34,49 @@
       "10. Prediction markets push OpenAI IPO expectations later into 2027"
     ],
     "crypto": [
-      "1. World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
-      "2. Kalshi to stop taking sports bets from New Yorkers under 21",
-      "3. Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-      "4. Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
-      "5. Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-      "6. Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-      "7. U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-      "8. WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-      "9. Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-      "10. Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting"
+      "1. Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
+      "2. California calls out Kalshi as illegal gambling operation in latest state lawsuit",
+      "3. Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+      "4. Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+      "5. Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+      "6. SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
+      "7. Why crypto companies are rushing to get national bank status",
+      "8. Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
+      "9. Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
+      "10. Live updates: Bitcoin holding near $60,000 with interest rates back on the rise"
     ],
     "viral": [
-      "1. Europe’s Planet A looks beyond climate tech with new $215M fund",
-      "2. The unfolding Jensen Huang scandal: a timeline",
-      "3. You can now use Claude by talking to your Apple Watch",
-      "4. Tariffs and taxes push battery prices up, but maybe not for long",
-      "5. Bolt moves in as Bird pulls scooters from dozens of cities",
-      "6. SpaceX is planning to launch $19 billion of chips into space every year",
-      "7. Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "8. There’s a lot of open-source robotics data all of a sudden",
-      "9. SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "10. Meta’s Muse Charm is officially on sale"
+      "1. Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "2. Waymo is opening its robotaxi services to teens in six more cities",
+      "3. Someone made a website to help you find your Spotify Wrapped Audio Twin",
+      "4. Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "5. Flock to lay off 28% of its staff",
+      "6. Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "7. Mastodon redesigns its app, putting custom feeds in the spotlight",
+      "8. Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+      "9. Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+      "10. AI software factories still need human help, says Sonar CEO Tariq Shaukat"
     ]
   },
   "hi": {
     "breaking": [
-      "1. Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-      "2. Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-      "3. China tested a new space-based weapon, Pentagon says",
-      "4. North Korea and China pledged closer ties in Kim's first state visit",
-      "5. India wants a bigger parliament – but who wins, who loses?",
-      "6. Ugandan music legend Jose Chameleone dies aged 47",
-      "7. Chinese cuisine gains Unesco cultural heritage status",
-      "8. Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
-      "9. Mass trial of more than 560 alleged gang members begins in El Salvador",
-      "10. More than 220 migrants die after boat capsizes off Mauritania, official says"
+      "1. Rubio warns Ukraine war risks spreading into other countries",
+      "2. German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "3. South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+      "4. US considering new Arctic strategy that would push allies to ramp up security spending",
+      "5. Confusion as hundreds feared dead in boat incident off Mauritania",
+      "6. Chile judge frees French athletes held after posing at off-bounds geoglyph",
+      "7. Trump condemns decision to strip John Wayne's name from California airport",
+      "8. North Korea and China pledged closer ties in Kim's first state visit",
+      "9. Two children and police officer killed by man in New Jersey",
+      "10. Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96"
     ],
     "india": [
-      "1. Keralam CM announces mission for lifelong personalised care for persons with disabilities",
-      "2. Special Parliament session on delimitation LIVE: Arjun Ram Meghwal moves the delimitation package in Rajya Sabha",
-      "3. CM Vijay to move Supreme Court against order dismissing his plea to reject election petition, Madras HC told",
-      "4. Palaniswami expresses happiness over Lok Sabha passing delimitation Bill",
-      "5. Centre has neglected Karnataka, says CM"
+      "1. It’s good: expelled JD(U) MLA Anant Singh on Lok Sabha clearing delimitation Bills",
+      "2. Special Parliament session on delimitation: Heated debate in Rajya Sabha as it takes up delimitation Bills",
+      "3. Special Parliament session on delimitation highlights: Rajya Sabha adjourned after late-night debate; PM appeals for unanimity on Bills",
+      "4. Two more AAP MLAs quit, switch to BJP ahead of 2027 Punjab polls",
+      "5. CBI registers case against man allegedly posing as PMO functionary"
     ],
     "finance": [
       "1. Warren Buffett, the billionaire sage of investing, dies at age 96",
@@ -91,28 +91,28 @@
       "10. Prediction markets push OpenAI IPO expectations later into 2027"
     ],
     "crypto": [
-      "1. World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
-      "2. Kalshi to stop taking sports bets from New Yorkers under 21",
-      "3. Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-      "4. Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
-      "5. Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-      "6. Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-      "7. U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-      "8. WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-      "9. Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-      "10. Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting"
+      "1. Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
+      "2. California calls out Kalshi as illegal gambling operation in latest state lawsuit",
+      "3. Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+      "4. Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+      "5. Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+      "6. SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
+      "7. Why crypto companies are rushing to get national bank status",
+      "8. Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
+      "9. Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
+      "10. Live updates: Bitcoin holding near $60,000 with interest rates back on the rise"
     ],
     "viral": [
-      "1. Europe’s Planet A looks beyond climate tech with new $215M fund",
-      "2. The unfolding Jensen Huang scandal: a timeline",
-      "3. You can now use Claude by talking to your Apple Watch",
-      "4. Tariffs and taxes push battery prices up, but maybe not for long",
-      "5. Bolt moves in as Bird pulls scooters from dozens of cities",
-      "6. SpaceX is planning to launch $19 billion of chips into space every year",
-      "7. Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "8. There’s a lot of open-source robotics data all of a sudden",
-      "9. SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "10. Meta’s Muse Charm is officially on sale"
+      "1. Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "2. Waymo is opening its robotaxi services to teens in six more cities",
+      "3. Someone made a website to help you find your Spotify Wrapped Audio Twin",
+      "4. Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "5. Flock to lay off 28% of its staff",
+      "6. Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "7. Mastodon redesigns its app, putting custom feeds in the spotlight",
+      "8. Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+      "9. Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+      "10. AI software factories still need human help, says Sonar CEO Tariq Shaukat"
     ]
   }
 }
