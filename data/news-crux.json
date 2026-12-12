@@ -1,25 +1,25 @@
 {
-  "edition": "morning",
-  "timestamp": "2026-12-12T09:54:23.611555+05:30",
+  "edition": "evening",
+  "timestamp": "2026-12-12T20:29:07.579576+05:30",
   "en": {
     "breaking": [
-      "1. Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "2. Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "3. One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "4. Senate passes funding bill to avert US government shutdown",
-      "5. Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "6. Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "7. Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "8. Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "9. Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-      "10. India-Bangladesh water treaty set to expire with no deal in sight"
+      "1. 'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "2. One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "3. Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "4. Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "5. Ex-Catalan president renews independence call after returning to Spain from exile",
+      "6. Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "7. Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "8. Senate passes funding bill to avert US government shutdown",
+      "9. Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "10. Napoleon sword sells for €3.16m but must remain permanently in France"
     ],
     "india": [
-      "1. What next after lapse of Ganga Water Treaty? | Explained",
-      "2. PM Modi four-nation tour LIVE: Future of India-Canada partnership 'promising', says Modi at Toronto rally",
-      "3. Hurling of stones at house in Delhi's Punjabi Camp leaves several injured; one critical",
-      "4. Religious prayers cannot obstruct public roads: Maharashtra Human Rights Commission",
-      "5. ED arrests Punjab doctor for turning rehab centres into ₹417 crore drug racket"
+      "1. Tusker’s death: Officer calls it an accident",
+      "2. Vahana Seva offers visual treat to devotees at Tiruchanur",
+      "3. Congress MLC candidate Sama reaches out to teachers, graduates",
+      "4. History-sheeter held for hurling petrol bomb in Vellore",
+      "5. Bandi Sanjay provides 3,000 PPE kits to hospitals in Karimnagar, Jagtial using MPLADS funds"
     ],
     "finance": [
       "1. Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
@@ -35,15 +35,15 @@
     ],
     "crypto": [
       "1. Here’s what happened in crypto today",
-      "2. US lawmaker moves to block CFTC’s prediction market framework",
-      "3. Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-      "4. Ledger finds 7 more apps affected by private key vulnerability",
-      "5. Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-      "6. Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-      "7. Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-      "8. Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
-      "9. Ledger says Bitcoin Taproot flaw was patched in November",
-      "10. THORChain proposal offers nodes a way to turn away illicit funds"
+      "2. Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "3. Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "4. ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+      "5. US lawmaker moves to block CFTC’s prediction market framework",
+      "6. Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "7. Ledger finds 7 more apps affected by private key vulnerability",
+      "8. Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+      "9. Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+      "10. Robinhood event contracts increase 117% as crypto trading volume nearly halves"
     ],
     "viral": [
       "1. Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -60,23 +60,23 @@
   },
   "hi": {
     "breaking": [
-      "1. Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "2. Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "3. One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "4. Senate passes funding bill to avert US government shutdown",
-      "5. Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "6. Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "7. Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "8. Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "9. Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-      "10. India-Bangladesh water treaty set to expire with no deal in sight"
+      "1. 'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "2. One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "3. Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "4. Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "5. Ex-Catalan president renews independence call after returning to Spain from exile",
+      "6. Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "7. Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "8. Senate passes funding bill to avert US government shutdown",
+      "9. Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "10. Napoleon sword sells for €3.16m but must remain permanently in France"
     ],
     "india": [
-      "1. What next after lapse of Ganga Water Treaty? | Explained",
-      "2. PM Modi four-nation tour LIVE: Future of India-Canada partnership 'promising', says Modi at Toronto rally",
-      "3. Hurling of stones at house in Delhi's Punjabi Camp leaves several injured; one critical",
-      "4. Religious prayers cannot obstruct public roads: Maharashtra Human Rights Commission",
-      "5. ED arrests Punjab doctor for turning rehab centres into ₹417 crore drug racket"
+      "1. Tusker’s death: Officer calls it an accident",
+      "2. Vahana Seva offers visual treat to devotees at Tiruchanur",
+      "3. Congress MLC candidate Sama reaches out to teachers, graduates",
+      "4. History-sheeter held for hurling petrol bomb in Vellore",
+      "5. Bandi Sanjay provides 3,000 PPE kits to hospitals in Karimnagar, Jagtial using MPLADS funds"
     ],
     "finance": [
       "1. Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
@@ -92,15 +92,15 @@
     ],
     "crypto": [
       "1. Here’s what happened in crypto today",
-      "2. US lawmaker moves to block CFTC’s prediction market framework",
-      "3. Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-      "4. Ledger finds 7 more apps affected by private key vulnerability",
-      "5. Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-      "6. Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-      "7. Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-      "8. Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
-      "9. Ledger says Bitcoin Taproot flaw was patched in November",
-      "10. THORChain proposal offers nodes a way to turn away illicit funds"
+      "2. Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "3. Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "4. ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+      "5. US lawmaker moves to block CFTC’s prediction market framework",
+      "6. Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "7. Ledger finds 7 more apps affected by private key vulnerability",
+      "8. Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+      "9. Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+      "10. Robinhood event contracts increase 117% as crypto trading volume nearly halves"
     ],
     "viral": [
       "1. Zoox co-founder’s newest project is a shape-shifting delivery robot",
