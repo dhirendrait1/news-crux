@@ -1,6 +1,6 @@
 {
-  "edition": "morning",
-  "timestamp": "2026-12-16T10:38:17.017866+05:30",
+  "edition": "evening",
+  "timestamp": "2026-12-16T17:21:33.210990+05:30",
   "en": {
     "breaking": [
       "1. Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
@@ -15,11 +15,11 @@
       "10. Europe votes for programme to send astronauts to space without Nasa or SpaceX"
     ],
     "india": [
-      "1. ‘Trump ko surrender, kar diya Narendra’: Congress slams PM on India-U.S. trade deal talks",
-      "2. FIR against Lokayukta DSP, four others over ₹1-crore extortion bid; DSP suspended",
-      "3. Bus carrying pilgrims from T.N. to Sabarimala meets with accident in Kottayam; 17 injured",
-      "4. India sees focus on tech, energy in U.S. ties after concluding trade deal talks",
-      "5. PM Modi four-nation tour LIVE: PM on the way to Brussels after concluding U.S. visit"
+      "1. Kumaraswamy critiques Ksheera Sambhrama, wonders if Hassan was chosen to recognise contributions of Deve Gowda, Revanna",
+      "2. Ex-facie contradiction in information on CJP leader Saurav Das’ place of birth: Passport office to Delhi HC",
+      "3. 200 SC paddy farmers in Keralam’s Kuttanad get support under AICRIP",
+      "4. Punjab Congress leader shot dead in Chandigarh",
+      "5. DMK president Stalin questions NOC given for construction on Tamil Nadu CM Vijay’s property"
     ],
     "finance": [
       "1. Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
@@ -34,28 +34,28 @@
       "10. Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner"
     ],
     "crypto": [
-      "1. Crypto insurers could scrutinize post-quantum plans at next renewals",
-      "2. Ava Labs CEO denies promoting prediction markets amid Turkey probe",
-      "3. Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-      "4. Here’s what happened in crypto today",
-      "5. Bitcoin dormant for 15 years moves at record pace: Galaxy",
-      "6. WisdomTree secures SEC relief for tokenized ETF shares",
-      "7. Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-      "8. Bank of England lays out final terms for sterling stablecoins",
-      "9. Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-      "10. US stablecoin rules could push Circle and SoFi toward Treasurys"
+      "1. ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+      "2. Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "3. Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "4. Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "5. Here’s what happened in crypto today",
+      "6. Crypto insurers could scrutinize post-quantum plans at next renewals",
+      "7. Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+      "8. Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+      "9. Bitcoin dormant for 15 years moves at record pace: Galaxy",
+      "10. WisdomTree secures SEC relief for tokenized ETF shares"
     ],
     "viral": [
-      "1. Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "2. Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-      "3. Cash cow? Halter’s smart collars now have it valued at $5.3B",
-      "4. Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "5. Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "6. Nvidia is latest to challenge Jev with its first open weight decision model",
-      "7. A new kind of cyberattack is targeting coding agents",
-      "8. Will a cuter robot get physical AI into homes faster?",
-      "9. AI agents are running into a busywork problem",
-      "10. Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog"
+      "1. Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "2. Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "3. Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "4. Cash cow? Halter’s smart collars now have it valued at $5.3B",
+      "5. Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "6. Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "7. Nvidia is latest to challenge Jev with its first open weight decision model",
+      "8. A new kind of cyberattack is targeting coding agents",
+      "9. Will a cuter robot get physical AI into homes faster?",
+      "10. AI agents are running into a busywork problem"
     ]
   },
   "hi": {
@@ -72,11 +72,11 @@
       "10. Europe votes for programme to send astronauts to space without Nasa or SpaceX"
     ],
     "india": [
-      "1. ‘Trump ko surrender, kar diya Narendra’: Congress slams PM on India-U.S. trade deal talks",
-      "2. FIR against Lokayukta DSP, four others over ₹1-crore extortion bid; DSP suspended",
-      "3. Bus carrying pilgrims from T.N. to Sabarimala meets with accident in Kottayam; 17 injured",
-      "4. India sees focus on tech, energy in U.S. ties after concluding trade deal talks",
-      "5. PM Modi four-nation tour LIVE: PM on the way to Brussels after concluding U.S. visit"
+      "1. Kumaraswamy critiques Ksheera Sambhrama, wonders if Hassan was chosen to recognise contributions of Deve Gowda, Revanna",
+      "2. Ex-facie contradiction in information on CJP leader Saurav Das’ place of birth: Passport office to Delhi HC",
+      "3. 200 SC paddy farmers in Keralam’s Kuttanad get support under AICRIP",
+      "4. Punjab Congress leader shot dead in Chandigarh",
+      "5. DMK president Stalin questions NOC given for construction on Tamil Nadu CM Vijay’s property"
     ],
     "finance": [
       "1. Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
@@ -91,28 +91,28 @@
       "10. Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner"
     ],
     "crypto": [
-      "1. Crypto insurers could scrutinize post-quantum plans at next renewals",
-      "2. Ava Labs CEO denies promoting prediction markets amid Turkey probe",
-      "3. Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-      "4. Here’s what happened in crypto today",
-      "5. Bitcoin dormant for 15 years moves at record pace: Galaxy",
-      "6. WisdomTree secures SEC relief for tokenized ETF shares",
-      "7. Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-      "8. Bank of England lays out final terms for sterling stablecoins",
-      "9. Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-      "10. US stablecoin rules could push Circle and SoFi toward Treasurys"
+      "1. ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+      "2. Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "3. Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "4. Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "5. Here’s what happened in crypto today",
+      "6. Crypto insurers could scrutinize post-quantum plans at next renewals",
+      "7. Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+      "8. Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+      "9. Bitcoin dormant for 15 years moves at record pace: Galaxy",
+      "10. WisdomTree secures SEC relief for tokenized ETF shares"
     ],
     "viral": [
-      "1. Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "2. Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-      "3. Cash cow? Halter’s smart collars now have it valued at $5.3B",
-      "4. Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "5. Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "6. Nvidia is latest to challenge Jev with its first open weight decision model",
-      "7. A new kind of cyberattack is targeting coding agents",
-      "8. Will a cuter robot get physical AI into homes faster?",
-      "9. AI agents are running into a busywork problem",
-      "10. Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog"
+      "1. Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "2. Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "3. Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "4. Cash cow? Halter’s smart collars now have it valued at $5.3B",
+      "5. Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "6. Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "7. Nvidia is latest to challenge Jev with its first open weight decision model",
+      "8. A new kind of cyberattack is targeting coding agents",
+      "9. Will a cuter robot get physical AI into homes faster?",
+      "10. AI agents are running into a busywork problem"
     ]
   }
 }
