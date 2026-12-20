@@ -1,25 +1,25 @@
 {
-  "edition": "evening",
-  "timestamp": "2026-12-19T21:29:21.121241+05:30",
+  "edition": "morning",
+  "timestamp": "2026-12-20T10:59:08.113036+05:30",
   "en": {
     "breaking": [
-      "1. Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "2. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "3. Ukraine strikes Russian bridge to Crimea, Russia says",
-      "4. Sydney to host William's environmental Earthshot Prize in 2027",
-      "5. US says thousands of Somali refugees could be deported",
-      "6. Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "7. Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "1. Police officers injured as Israel anti-government protests turn violent",
+      "2. Serbia seeks international help to investigate factory explosion",
+      "3. Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "4. Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "5. Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "6. Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "7. US says thousands of Somali refugees could be deported",
       "8. Fiji extends state of disaster as El Niño fuels severe drought",
-      "9. Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "10. US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal"
+      "9. First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "10. Ukraine strikes Russian bridge to Crimea, Russia says"
     ],
     "india": [
-      "1. Experts call for sustainable transport, improved road safety in Keralam",
-      "2. Sabarimala rush exceeds capacity, parking facilities stretched: ADGP Vijayan",
-      "3. Ashraf Mir, Rafi Mir among four leaders who rejoin PDP ahead of bypolls",
-      "4. Karnataka: Tusker that killed four persons in Kodagu captured, moved to Dubare elephant camp",
-      "5. Karnataka gets less than ₹1,000 per elephant under Project Elephant: Ponnanna"
+      "1. All-party meeting underway ahead of Winter Session; Opposition likely to raise SIR, tribal rights, banking reforms",
+      "2. Medical equipment irregularities case: Allahabad High Court directs Registrar General to keep BHU enquiry reports in custody",
+      "3. Why the Judiciary is upset over Abhishek Banerjee’s remarks | Explained",
+      "4. Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
+      "5. Modi government should have ministry of targeting Opposition: Sibal after FIR against Sonia"
     ],
     "finance": [
       "1. U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -46,37 +46,37 @@
       "10. Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum"
     ],
     "viral": [
-      "1. Cybersecurity leaders are not alright",
-      "2. What Colossal didn’t say about its dire wolves",
-      "3. a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "4. Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-      "5. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "6. Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "7. TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "8. AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "9. OpenAI adds live video chat to ChatGPT",
-      "10. Thinking Machines launches its real-time AI model in limited preview"
+      "1. Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "2. FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "3. Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "4. The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "5. The best gadgets to make traveling easier this holiday season",
+      "6. Cybersecurity leaders are not alright",
+      "7. What Colossal didn’t say about its dire wolves",
+      "8. a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "9. Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "10. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
     ]
   },
   "hi": {
     "breaking": [
-      "1. Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "2. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "3. Ukraine strikes Russian bridge to Crimea, Russia says",
-      "4. Sydney to host William's environmental Earthshot Prize in 2027",
-      "5. US says thousands of Somali refugees could be deported",
-      "6. Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "7. Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "1. Police officers injured as Israel anti-government protests turn violent",
+      "2. Serbia seeks international help to investigate factory explosion",
+      "3. Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "4. Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "5. Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "6. Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "7. US says thousands of Somali refugees could be deported",
       "8. Fiji extends state of disaster as El Niño fuels severe drought",
-      "9. Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "10. US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal"
+      "9. First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "10. Ukraine strikes Russian bridge to Crimea, Russia says"
     ],
     "india": [
-      "1. Experts call for sustainable transport, improved road safety in Keralam",
-      "2. Sabarimala rush exceeds capacity, parking facilities stretched: ADGP Vijayan",
-      "3. Ashraf Mir, Rafi Mir among four leaders who rejoin PDP ahead of bypolls",
-      "4. Karnataka: Tusker that killed four persons in Kodagu captured, moved to Dubare elephant camp",
-      "5. Karnataka gets less than ₹1,000 per elephant under Project Elephant: Ponnanna"
+      "1. All-party meeting underway ahead of Winter Session; Opposition likely to raise SIR, tribal rights, banking reforms",
+      "2. Medical equipment irregularities case: Allahabad High Court directs Registrar General to keep BHU enquiry reports in custody",
+      "3. Why the Judiciary is upset over Abhishek Banerjee’s remarks | Explained",
+      "4. Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
+      "5. Modi government should have ministry of targeting Opposition: Sibal after FIR against Sonia"
     ],
     "finance": [
       "1. U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -103,16 +103,16 @@
       "10. Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum"
     ],
     "viral": [
-      "1. Cybersecurity leaders are not alright",
-      "2. What Colossal didn’t say about its dire wolves",
-      "3. a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "4. Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-      "5. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "6. Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "7. TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "8. AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "9. OpenAI adds live video chat to ChatGPT",
-      "10. Thinking Machines launches its real-time AI model in limited preview"
+      "1. Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "2. FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "3. Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "4. The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "5. The best gadgets to make traveling easier this holiday season",
+      "6. Cybersecurity leaders are not alright",
+      "7. What Colossal didn’t say about its dire wolves",
+      "8. a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "9. Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "10. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
     ]
   }
 }
