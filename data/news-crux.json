@@ -1,25 +1,25 @@
 {
-  "edition": "morning",
-  "timestamp": "2026-12-20T10:59:08.113036+05:30",
+  "edition": "evening",
+  "timestamp": "2026-12-20T21:46:16.400444+05:30",
   "en": {
     "breaking": [
-      "1. Police officers injured as Israel anti-government protests turn violent",
-      "2. Serbia seeks international help to investigate factory explosion",
-      "3. Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "4. Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "5. Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "6. Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "7. US says thousands of Somali refugees could be deported",
-      "8. Fiji extends state of disaster as El Niño fuels severe drought",
-      "9. First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "10. Ukraine strikes Russian bridge to Crimea, Russia says"
+      "1. Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "2. Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "3. Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "4. Serbia seeks international help to investigate factory explosion",
+      "5. Maldives says it has documents showing historic claim to Chagos Islands",
+      "6. Jordan executes three men over deadly church shooting",
+      "7. Iran bans sale of GTA 6 over violence and nudity",
+      "8. Vance calls out hecklers as he's booed at conservative conference",
+      "9. Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "10. Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel"
     ],
     "india": [
-      "1. All-party meeting underway ahead of Winter Session; Opposition likely to raise SIR, tribal rights, banking reforms",
-      "2. Medical equipment irregularities case: Allahabad High Court directs Registrar General to keep BHU enquiry reports in custody",
-      "3. Why the Judiciary is upset over Abhishek Banerjee’s remarks | Explained",
-      "4. Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
-      "5. Modi government should have ministry of targeting Opposition: Sibal after FIR against Sonia"
+      "1. Modi provided stable government amid most ‘negative Opposition’: BJP",
+      "2. 15-year-old in Ernakulam undergoes heart transplant",
+      "3. West Bengal mine explosion LIVE: Compensation to be disbursed through DMs, says minister; 35 of 42 bodies brought to surface",
+      "4. KCR asks party legislators to raise drought, river water issues in Assembly",
+      "5. Vellappally Natesan should not interfere in Congress party’s internal affairs, says V.M. Sudheeran"
     ],
     "finance": [
       "1. U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -34,49 +34,49 @@
       "10. Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken"
     ],
     "crypto": [
-      "1. Binance restricts KuCoin transactions following EU sanctions",
+      "1. How the fight against financial crime is helping criminals",
       "2. Here’s what happened in crypto today",
-      "3. Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "4. Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "5. French Parliament passes 2027 budget without stablecoin swap tax",
-      "6. SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "7. Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-      "8. Bitget secures Dubai license for spot and margin crypto trading",
-      "9. World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-      "10. Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum"
+      "3. Microsoft accelerates post-quantum encryption development: Reuters",
+      "4. Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "5. Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "6. Binance restricts KuCoin transactions following EU sanctions",
+      "7. Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+      "8. Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "9. French Parliament passes 2027 budget without stablecoin swap tax",
+      "10. SEC staff grants relief for Bullish, Equiniti stock tokenization"
     ],
     "viral": [
-      "1. Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-      "2. FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "3. Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "4. The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-      "5. The best gadgets to make traveling easier this holiday season",
-      "6. Cybersecurity leaders are not alright",
-      "7. What Colossal didn’t say about its dire wolves",
-      "8. a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "9. Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-      "10. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
+      "1. a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "2. Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "3. FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "4. Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "5. The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "6. The best gadgets to make traveling easier this holiday season",
+      "7. Cybersecurity leaders are not alright",
+      "8. What Colossal didn’t say about its dire wolves",
+      "9. a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "10. Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates"
     ]
   },
   "hi": {
     "breaking": [
-      "1. Police officers injured as Israel anti-government protests turn violent",
-      "2. Serbia seeks international help to investigate factory explosion",
-      "3. Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "4. Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "5. Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "6. Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "7. US says thousands of Somali refugees could be deported",
-      "8. Fiji extends state of disaster as El Niño fuels severe drought",
-      "9. First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "10. Ukraine strikes Russian bridge to Crimea, Russia says"
+      "1. Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "2. Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "3. Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "4. Serbia seeks international help to investigate factory explosion",
+      "5. Maldives says it has documents showing historic claim to Chagos Islands",
+      "6. Jordan executes three men over deadly church shooting",
+      "7. Iran bans sale of GTA 6 over violence and nudity",
+      "8. Vance calls out hecklers as he's booed at conservative conference",
+      "9. Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "10. Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel"
     ],
     "india": [
-      "1. All-party meeting underway ahead of Winter Session; Opposition likely to raise SIR, tribal rights, banking reforms",
-      "2. Medical equipment irregularities case: Allahabad High Court directs Registrar General to keep BHU enquiry reports in custody",
-      "3. Why the Judiciary is upset over Abhishek Banerjee’s remarks | Explained",
-      "4. Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
-      "5. Modi government should have ministry of targeting Opposition: Sibal after FIR against Sonia"
+      "1. Modi provided stable government amid most ‘negative Opposition’: BJP",
+      "2. 15-year-old in Ernakulam undergoes heart transplant",
+      "3. West Bengal mine explosion LIVE: Compensation to be disbursed through DMs, says minister; 35 of 42 bodies brought to surface",
+      "4. KCR asks party legislators to raise drought, river water issues in Assembly",
+      "5. Vellappally Natesan should not interfere in Congress party’s internal affairs, says V.M. Sudheeran"
     ],
     "finance": [
       "1. U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -91,28 +91,28 @@
       "10. Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken"
     ],
     "crypto": [
-      "1. Binance restricts KuCoin transactions following EU sanctions",
+      "1. How the fight against financial crime is helping criminals",
       "2. Here’s what happened in crypto today",
-      "3. Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "4. Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "5. French Parliament passes 2027 budget without stablecoin swap tax",
-      "6. SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "7. Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-      "8. Bitget secures Dubai license for spot and margin crypto trading",
-      "9. World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-      "10. Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum"
+      "3. Microsoft accelerates post-quantum encryption development: Reuters",
+      "4. Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "5. Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "6. Binance restricts KuCoin transactions following EU sanctions",
+      "7. Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+      "8. Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "9. French Parliament passes 2027 budget without stablecoin swap tax",
+      "10. SEC staff grants relief for Bullish, Equiniti stock tokenization"
     ],
     "viral": [
-      "1. Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-      "2. FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "3. Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "4. The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-      "5. The best gadgets to make traveling easier this holiday season",
-      "6. Cybersecurity leaders are not alright",
-      "7. What Colossal didn’t say about its dire wolves",
-      "8. a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "9. Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-      "10. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
+      "1. a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "2. Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "3. FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "4. Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "5. The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "6. The best gadgets to make traveling easier this holiday season",
+      "7. Cybersecurity leaders are not alright",
+      "8. What Colossal didn’t say about its dire wolves",
+      "9. a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "10. Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates"
     ]
   }
 }
