@@ -1,25 +1,25 @@
 {
   "edition": "evening",
-  "timestamp": "2026-12-22T12:25:11.290085+05:30",
+  "timestamp": "2026-12-22T23:36:45.395243+05:30",
   "en": {
     "breaking": [
-      "1. US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "2. Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "3. Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "4. Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "5. Two polar bears killed in Iceland after rare sighting in country",
-      "6. Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "7. Greenland's PM says plan made in case he was seized by US",
-      "8. Why Canada is asking citizens to keep cash on hand",
-      "9. OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "10. European investigators to help Serbia establish cause of deadly explosion"
+      "1. Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "2. Six members of Maradona's medical team guilty of contributing to his death",
+      "3. Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "4. China and EU criticise US move to restrict AI chip exports",
+      "5. New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "6. Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "7. Houthis and Yemen government trade blame after strike kills 17",
+      "8. Iran blames US for deadly drone strike in Iraq",
+      "9. India bans foreigners from joining anti-government protests",
+      "10. Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill"
     ],
     "india": [
-      "1. Tamil Thai Vazhthu must be played first during convocations of State-run universities: Justice N. Anand Venkatesh of Madras HC",
-      "2. Crop failure pushes farmer to end life in Thanjavur district",
-      "3. Parliament Winter Session LIVE: Rijiju says Opposition 'trying to run away from discussion', as members protest over tribal rights issues",
-      "4. M.P. police outpost blast: Arrested man 'planted bomb' at behest of three unknown persons, says ATS",
-      "5. Mekedatu’s surrounding landscape has recorded tiger presence: NTCA"
+      "1. Under-16 national pickleball winners feted",
+      "2. FM Sitharaman takes on Opposition on budget planning, rupee, inflation and measures for poll-bound States",
+      "3. Uttar Pradesh Assembly polls 2027: Congress, SP move closer to seat-sharing pact",
+      "4. Keralam headmasters’ union seeks daily-wage posts to replace Census duty absences",
+      "5. Parliament Winter Session highlights: Lok Sabha passes the Appropriation Bill before it adjourns for the day"
     ],
     "finance": [
       "1. The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
@@ -34,49 +34,49 @@
       "10. Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why"
     ],
     "crypto": [
-      "1. Here’s what happened in crypto today",
-      "2. BitGo wins $100M ruling against Galaxy Digital over failed merger",
-      "3. Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "4. Bangladesh banks begin restoring online services after cyberattack fears",
-      "5. Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-      "6. US Congress passes bill to ban prediction market bets on war, death",
-      "7. AI models cast doubt on agentic payments gaining traction in 2027",
-      "8. JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-      "9. BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "10. Bitmine reaches 5% of Ether supply despite $11B in paper losses"
+      "1. Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "2. USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "3. Here’s what happened in crypto today",
+      "4. Stacks moves up post-quantum upgrade target to Q1 2027",
+      "5. Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+      "6. Russia passes bill with up to 5 years in prison for illegal crypto mining",
+      "7. Banks vs crypto: Who is more resilient to AI and quantum threats?",
+      "8. South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "9. Eclipse announces wind-down 2 years after mainnet launch",
+      "10. Bitcoin rebounds above $45K as Asian stocks slide on US chip bill"
     ],
     "viral": [
-      "1. Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "2. This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "3. Less diligence, smaller stakes — how VC has changed in the last decade",
-      "4. OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "5. Slate Auto starts production of its low-cost analog EV pickup truck",
-      "6. Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "7. Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "8. Another AI employee leaves Google over frontier pacing concerns",
-      "9. OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "10. Proton takes on Google Translate with a privacy-focused translation service"
+      "1. Uber and WeRide expand self-driving vehicle partnership to London",
+      "2. Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "3. FTC sues Roblox for allegedly deceiving parents about child safety",
+      "4. Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "5. Are we in the middle of the next crypto war?",
+      "6. Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "7. Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "8. This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "9. Less diligence, smaller stakes — how VC has changed in the last decade",
+      "10. OpenAI is loosening restrictions on its models for cybersecurity pros"
     ]
   },
   "hi": {
     "breaking": [
-      "1. US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "2. Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "3. Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "4. Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "5. Two polar bears killed in Iceland after rare sighting in country",
-      "6. Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "7. Greenland's PM says plan made in case he was seized by US",
-      "8. Why Canada is asking citizens to keep cash on hand",
-      "9. OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "10. European investigators to help Serbia establish cause of deadly explosion"
+      "1. Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "2. Six members of Maradona's medical team guilty of contributing to his death",
+      "3. Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "4. China and EU criticise US move to restrict AI chip exports",
+      "5. New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "6. Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "7. Houthis and Yemen government trade blame after strike kills 17",
+      "8. Iran blames US for deadly drone strike in Iraq",
+      "9. India bans foreigners from joining anti-government protests",
+      "10. Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill"
     ],
     "india": [
-      "1. Tamil Thai Vazhthu must be played first during convocations of State-run universities: Justice N. Anand Venkatesh of Madras HC",
-      "2. Crop failure pushes farmer to end life in Thanjavur district",
-      "3. Parliament Winter Session LIVE: Rijiju says Opposition 'trying to run away from discussion', as members protest over tribal rights issues",
-      "4. M.P. police outpost blast: Arrested man 'planted bomb' at behest of three unknown persons, says ATS",
-      "5. Mekedatu’s surrounding landscape has recorded tiger presence: NTCA"
+      "1. Under-16 national pickleball winners feted",
+      "2. FM Sitharaman takes on Opposition on budget planning, rupee, inflation and measures for poll-bound States",
+      "3. Uttar Pradesh Assembly polls 2027: Congress, SP move closer to seat-sharing pact",
+      "4. Keralam headmasters’ union seeks daily-wage posts to replace Census duty absences",
+      "5. Parliament Winter Session highlights: Lok Sabha passes the Appropriation Bill before it adjourns for the day"
     ],
     "finance": [
       "1. The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
@@ -91,28 +91,28 @@
       "10. Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why"
     ],
     "crypto": [
-      "1. Here’s what happened in crypto today",
-      "2. BitGo wins $100M ruling against Galaxy Digital over failed merger",
-      "3. Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "4. Bangladesh banks begin restoring online services after cyberattack fears",
-      "5. Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-      "6. US Congress passes bill to ban prediction market bets on war, death",
-      "7. AI models cast doubt on agentic payments gaining traction in 2027",
-      "8. JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-      "9. BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "10. Bitmine reaches 5% of Ether supply despite $11B in paper losses"
+      "1. Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "2. USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "3. Here’s what happened in crypto today",
+      "4. Stacks moves up post-quantum upgrade target to Q1 2027",
+      "5. Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+      "6. Russia passes bill with up to 5 years in prison for illegal crypto mining",
+      "7. Banks vs crypto: Who is more resilient to AI and quantum threats?",
+      "8. South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "9. Eclipse announces wind-down 2 years after mainnet launch",
+      "10. Bitcoin rebounds above $45K as Asian stocks slide on US chip bill"
     ],
     "viral": [
-      "1. Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "2. This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "3. Less diligence, smaller stakes — how VC has changed in the last decade",
-      "4. OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "5. Slate Auto starts production of its low-cost analog EV pickup truck",
-      "6. Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "7. Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "8. Another AI employee leaves Google over frontier pacing concerns",
-      "9. OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "10. Proton takes on Google Translate with a privacy-focused translation service"
+      "1. Uber and WeRide expand self-driving vehicle partnership to London",
+      "2. Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "3. FTC sues Roblox for allegedly deceiving parents about child safety",
+      "4. Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "5. Are we in the middle of the next crypto war?",
+      "6. Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "7. Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "8. This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "9. Less diligence, smaller stakes — how VC has changed in the last decade",
+      "10. OpenAI is loosening restrictions on its models for cybersecurity pros"
     ]
   }
 }
