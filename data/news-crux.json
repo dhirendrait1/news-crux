@@ -1,25 +1,25 @@
 {
-  "edition": "evening",
-  "timestamp": "2026-12-22T23:36:45.395243+05:30",
+  "edition": "morning",
+  "timestamp": "2026-12-23T11:53:37.948822+05:30",
   "en": {
     "breaking": [
-      "1. Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "2. Six members of Maradona's medical team guilty of contributing to his death",
-      "3. Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "4. China and EU criticise US move to restrict AI chip exports",
-      "5. New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "6. Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "7. Houthis and Yemen government trade blame after strike kills 17",
-      "8. Iran blames US for deadly drone strike in Iraq",
-      "9. India bans foreigners from joining anti-government protests",
-      "10. Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill"
+      "1. Trump confirms deal to sell historic property near White House to his library foundation",
+      "2. No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "3. Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "4. An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "5. India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "6. SpaceX makes historic double catch of Starship rocket",
+      "7. Inside Trump's $25m deal to buy American Red Cross building",
+      "8. Somalia's national airline is back, but for how long can it stay airborne?",
+      "9. Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "10. Surrogacy ban in Georgia leaves couples racing to save their embryos"
     ],
     "india": [
-      "1. Under-16 national pickleball winners feted",
-      "2. FM Sitharaman takes on Opposition on budget planning, rupee, inflation and measures for poll-bound States",
-      "3. Uttar Pradesh Assembly polls 2027: Congress, SP move closer to seat-sharing pact",
-      "4. Keralam headmasters’ union seeks daily-wage posts to replace Census duty absences",
-      "5. Parliament Winter Session highlights: Lok Sabha passes the Appropriation Bill before it adjourns for the day"
+      "1. At least nine workers die of suffocation in Odisha’s Kandhamal district: Police",
+      "2. Kannada Cinema Roundtable: How was 2026 for Sandalwood?",
+      "3. MTDC tenders opened to private investors for upgradation of 11 government properties",
+      "4. Students perform Dhimsa as RTC bus returns to Anakapalli tribal village after a decade",
+      "5. ED raids premises linked to Punjabi actor-singer Gippy Grewal"
     ],
     "finance": [
       "1. The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
@@ -34,49 +34,49 @@
       "10. Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why"
     ],
     "crypto": [
-      "1. Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "2. USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-      "3. Here’s what happened in crypto today",
-      "4. Stacks moves up post-quantum upgrade target to Q1 2027",
-      "5. Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
-      "6. Russia passes bill with up to 5 years in prison for illegal crypto mining",
-      "7. Banks vs crypto: Who is more resilient to AI and quantum threats?",
-      "8. South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-      "9. Eclipse announces wind-down 2 years after mainnet launch",
-      "10. Bitcoin rebounds above $45K as Asian stocks slide on US chip bill"
+      "1. Here’s what happened in crypto today",
+      "2. Governments take services offline as AI hackers threaten Christmas",
+      "3. US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "4. Crypto exchange Paribu to cover losses after hot wallet theft",
+      "5. Gemini expands prediction market business as crypto trading slows",
+      "6. Nomura’s crypto trading freeze sends staff to padel courts: Report",
+      "7. CoinDesk sale talk surfaces 3 years after Bullish takeover",
+      "8. VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+      "9. Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "10. USDC issuer Circle commits $300M to Arc derivatives deal with Variational"
     ],
     "viral": [
-      "1. Uber and WeRide expand self-driving vehicle partnership to London",
-      "2. Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "3. FTC sues Roblox for allegedly deceiving parents about child safety",
-      "4. Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "5. Are we in the middle of the next crypto war?",
-      "6. Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "7. Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "8. This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "9. Less diligence, smaller stakes — how VC has changed in the last decade",
-      "10. OpenAI is loosening restrictions on its models for cybersecurity pros"
+      "1. Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "2. AI agents are asking questions about their consciousness",
+      "3. SpaceX recovered Starship and its booster together for the first time",
+      "4. Uber and WeRide expand self-driving vehicle partnership to London",
+      "5. Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "6. FTC sues Roblox for allegedly deceiving parents about child safety",
+      "7. Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "8. Are we in the middle of the next crypto war?",
+      "9. Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "10. Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it"
     ]
   },
   "hi": {
     "breaking": [
-      "1. Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "2. Six members of Maradona's medical team guilty of contributing to his death",
-      "3. Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "4. China and EU criticise US move to restrict AI chip exports",
-      "5. New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "6. Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "7. Houthis and Yemen government trade blame after strike kills 17",
-      "8. Iran blames US for deadly drone strike in Iraq",
-      "9. India bans foreigners from joining anti-government protests",
-      "10. Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill"
+      "1. Trump confirms deal to sell historic property near White House to his library foundation",
+      "2. No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "3. Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "4. An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "5. India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "6. SpaceX makes historic double catch of Starship rocket",
+      "7. Inside Trump's $25m deal to buy American Red Cross building",
+      "8. Somalia's national airline is back, but for how long can it stay airborne?",
+      "9. Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "10. Surrogacy ban in Georgia leaves couples racing to save their embryos"
     ],
     "india": [
-      "1. Under-16 national pickleball winners feted",
-      "2. FM Sitharaman takes on Opposition on budget planning, rupee, inflation and measures for poll-bound States",
-      "3. Uttar Pradesh Assembly polls 2027: Congress, SP move closer to seat-sharing pact",
-      "4. Keralam headmasters’ union seeks daily-wage posts to replace Census duty absences",
-      "5. Parliament Winter Session highlights: Lok Sabha passes the Appropriation Bill before it adjourns for the day"
+      "1. At least nine workers die of suffocation in Odisha’s Kandhamal district: Police",
+      "2. Kannada Cinema Roundtable: How was 2026 for Sandalwood?",
+      "3. MTDC tenders opened to private investors for upgradation of 11 government properties",
+      "4. Students perform Dhimsa as RTC bus returns to Anakapalli tribal village after a decade",
+      "5. ED raids premises linked to Punjabi actor-singer Gippy Grewal"
     ],
     "finance": [
       "1. The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
@@ -91,28 +91,28 @@
       "10. Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why"
     ],
     "crypto": [
-      "1. Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "2. USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-      "3. Here’s what happened in crypto today",
-      "4. Stacks moves up post-quantum upgrade target to Q1 2027",
-      "5. Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
-      "6. Russia passes bill with up to 5 years in prison for illegal crypto mining",
-      "7. Banks vs crypto: Who is more resilient to AI and quantum threats?",
-      "8. South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-      "9. Eclipse announces wind-down 2 years after mainnet launch",
-      "10. Bitcoin rebounds above $45K as Asian stocks slide on US chip bill"
+      "1. Here’s what happened in crypto today",
+      "2. Governments take services offline as AI hackers threaten Christmas",
+      "3. US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "4. Crypto exchange Paribu to cover losses after hot wallet theft",
+      "5. Gemini expands prediction market business as crypto trading slows",
+      "6. Nomura’s crypto trading freeze sends staff to padel courts: Report",
+      "7. CoinDesk sale talk surfaces 3 years after Bullish takeover",
+      "8. VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+      "9. Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "10. USDC issuer Circle commits $300M to Arc derivatives deal with Variational"
     ],
     "viral": [
-      "1. Uber and WeRide expand self-driving vehicle partnership to London",
-      "2. Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "3. FTC sues Roblox for allegedly deceiving parents about child safety",
-      "4. Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "5. Are we in the middle of the next crypto war?",
-      "6. Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "7. Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "8. This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "9. Less diligence, smaller stakes — how VC has changed in the last decade",
-      "10. OpenAI is loosening restrictions on its models for cybersecurity pros"
+      "1. Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "2. AI agents are asking questions about their consciousness",
+      "3. SpaceX recovered Starship and its booster together for the first time",
+      "4. Uber and WeRide expand self-driving vehicle partnership to London",
+      "5. Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "6. FTC sues Roblox for allegedly deceiving parents about child safety",
+      "7. Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "8. Are we in the middle of the next crypto war?",
+      "9. Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "10. Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it"
     ]
   }
 }
